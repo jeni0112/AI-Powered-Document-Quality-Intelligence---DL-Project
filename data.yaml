@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['Document-detection']
+
+roboflow:
+  workspace: jenifer11992-gmail-com
+  project: document-detection-jv6wy
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/jenifer11992-gmail-com/document-detection-jv6wy/dataset/2
